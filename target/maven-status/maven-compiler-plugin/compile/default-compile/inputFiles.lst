@@ -1,0 +1,13 @@
+c:\UNIVERSIDAD\7 NIVEL\Programacion Avanzada\P1\Laboratorio1\streams\src\main\java\com\laboratorio\streams\controller\TareaController.java
+c:\UNIVERSIDAD\7 NIVEL\Programacion Avanzada\P1\Laboratorio1\streams\src\main\java\com\laboratorio\streams\dto\ResumenEstadoDTO.java
+c:\UNIVERSIDAD\7 NIVEL\Programacion Avanzada\P1\Laboratorio1\streams\src\main\java\com\laboratorio\streams\dto\TareaRequestDTO.java
+c:\UNIVERSIDAD\7 NIVEL\Programacion Avanzada\P1\Laboratorio1\streams\src\main\java\com\laboratorio\streams\dto\TareaResponseDTO.java
+c:\UNIVERSIDAD\7 NIVEL\Programacion Avanzada\P1\Laboratorio1\streams\src\main\java\com\laboratorio\streams\entity\EstadoTarea.java
+c:\UNIVERSIDAD\7 NIVEL\Programacion Avanzada\P1\Laboratorio1\streams\src\main\java\com\laboratorio\streams\entity\Tarea.java
+c:\UNIVERSIDAD\7 NIVEL\Programacion Avanzada\P1\Laboratorio1\streams\src\main\java\com\laboratorio\streams\exception\ErrorResponse.java
+c:\UNIVERSIDAD\7 NIVEL\Programacion Avanzada\P1\Laboratorio1\streams\src\main\java\com\laboratorio\streams\exception\GlobalExceptionHandler.java
+c:\UNIVERSIDAD\7 NIVEL\Programacion Avanzada\P1\Laboratorio1\streams\src\main\java\com\laboratorio\streams\exception\RecursoNoEncontradoException.java
+c:\UNIVERSIDAD\7 NIVEL\Programacion Avanzada\P1\Laboratorio1\streams\src\main\java\com\laboratorio\streams\repository\TareaRepository.java
+c:\UNIVERSIDAD\7 NIVEL\Programacion Avanzada\P1\Laboratorio1\streams\src\main\java\com\laboratorio\streams\service\impl\TareaServiceImpl.java
+c:\UNIVERSIDAD\7 NIVEL\Programacion Avanzada\P1\Laboratorio1\streams\src\main\java\com\laboratorio\streams\service\TareaService.java
+c:\UNIVERSIDAD\7 NIVEL\Programacion Avanzada\P1\Laboratorio1\streams\src\main\java\com\laboratorio\streams\StreamsApplication.java

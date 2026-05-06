@@ -1,0 +1,13 @@
+com\laboratorio\streams\service\impl\TareaServiceImpl.class
+com\laboratorio\streams\repository\TareaRepository.class
+com\laboratorio\streams\entity\Tarea.class
+com\laboratorio\streams\exception\RecursoNoEncontradoException.class
+com\laboratorio\streams\exception\GlobalExceptionHandler.class
+com\laboratorio\streams\service\TareaService.class
+com\laboratorio\streams\controller\TareaController.class
+com\laboratorio\streams\exception\ErrorResponse.class
+com\laboratorio\streams\StreamsApplication.class
+com\laboratorio\streams\entity\EstadoTarea.class
+com\laboratorio\streams\dto\ResumenEstadoDTO.class
+com\laboratorio\streams\dto\TareaResponseDTO.class
+com\laboratorio\streams\dto\TareaRequestDTO.class

@@ -1,0 +1,12 @@
+.git
+.github
+.idea
+.mvn/wrapper
+README.md
+HELP.md
+docker/
+src/
+
+# Keep only the built artifact in Docker context
+target/*
+!target/*.jar
